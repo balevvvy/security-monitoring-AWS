@@ -1,0 +1,7 @@
+# Copy file ini menjadi terraform.tfvars dan isi dengan nilai milikmu sendiri.
+# JANGAN commit terraform.tfvars ke git.
+
+aws_account_id   = "000000000000"
+aws_region       = "us-east-1"
+key_pair_name    = "vockey"
+notification_email = "email-kamu@student.ub.ac.id"
