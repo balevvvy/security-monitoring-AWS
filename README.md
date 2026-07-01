@@ -16,9 +16,9 @@ Plus layanan AWS terkelola: CloudTrail, CloudWatch (Logs, Metric Filter, Alarm),
 
 ## Komponen Deteksi
 
-- **9 Suricata rules**: port scan, brute force (SSH/RDP), akses port mencurigakan, DoS (ICMP/SYN flood), Telnet
-- **6 CloudWatch Metric Filter**: login gagal, root usage, security group changes, IAM changes, unauthorized API calls, EC2 instance changes
-- **8 CloudWatch Alarm**, termasuk alarm bertingkat (fast 5 menit / slow 1 jam) untuk login gagal guna mengantisipasi serangan low-and-slow
+- ** Suricata rules**: port scan, brute force (SSH/RDP), akses port mencurigakan, DoS (ICMP/SYN flood), Telnet
+- ** CloudWatch Metric Filter**: login gagal, root usage, security group changes, IAM changes, unauthorized API calls, EC2 instance changes
+- ** CloudWatch Alarm**, termasuk alarm bertingkat (fast 5 menit / slow 1 jam) untuk login gagal guna mengantisipasi serangan low-and-slow
 
 ## Prasyarat
 
